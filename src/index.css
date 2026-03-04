@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --soil: #1B3A2D;
+    --moss: #2D6A4F;
+    --sage: #52B788;
+    --wheat: #D4A853;
+    --sky: #90CAF9;
+    --cream: #F8F5EE;
+    --card: #FFFFFF;
+    --muted: #6B7280;
+    --danger: #E07B54;
+  }
+
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  body {
+    @apply bg-[var(--cream)] text-gray-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl shadow-md border border-gray-100 bg-white p-6;
+  }
+
+  .btn-primary {
+    @apply bg-green-800 hover:bg-green-700 text-white rounded-xl px-6 py-3 font-medium transition-all;
+  }
+
+  .input-field {
+    @apply border border-gray-200 rounded-xl px-4 py-3 focus:ring-2 focus:ring-green-400 bg-gray-50 w-full outline-none transition-all;
+  }
+
+  .section-header {
+    @apply text-2xl font-bold text-green-900 font-serif;
+  }
+
+  .label-text {
+    @apply text-xs uppercase tracking-widest text-gray-400 font-medium;
+  }
+}
