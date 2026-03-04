@@ -21,20 +21,5 @@ export default function Header() {
         return <CloudSun className="w-4 h-4 text-wheat" />;
     };
 
-    return (
-        <header className="h-20 bg-white border-b border-gray-100 flex items-center justify-between px-6 shrink-0 shadow-sm z-10 relative">
-            <div className="flex items-center gap-4">
-                {/* Breadcrumb / Title */}
-                <div>
-                    <h2 className="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">
-                        Step 0{currentStep}
-                    </h2>
-                    <h1 className="text-lg font-serif font-bold text-soil">
-                        {stepNames[currentStep]}
-                    </h1>
-                </div>
-            </div>
-
-        </header>
-    );
+    return 
 }
